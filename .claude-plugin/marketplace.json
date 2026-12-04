@@ -1,0 +1,11 @@
+{
+  "name": "working-notes",
+  "owner": { "name": "Johan Westö" },
+  "plugins": [
+    {
+      "name": "working-notes",
+      "source": "./",
+      "description": "Lets the agent log what it observes while working, per turn, and review the log later to improve the repo's instructions and code."
+    }
+  ]
+}
