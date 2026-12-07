@@ -20,10 +20,10 @@ asks you to change it.
 You are here on one of the signals in the description. Re-read the instruction or code once;
 if the signal still stands, log it. Code that breaks the repo's own architecture rules (in its
 AGENTS.md, CLAUDE.md or similar) is logged as `scattered` even when it cost you little, since
-every later reader pays. Do not log your own slip where the text was clear, or problems in
-tools outside the repo, except this plugin's own skills and hook: log those with the subject
-`working-notes › <skill or hook>`. A subagent's report is part of your turn: when you brief one,
-ask it to report what it could not do or had to work out, and log that as yours.
+every later reader pays. Do not log problems in tools outside the repo, except this plugin's
+own skills and hook: log those with the subject `working-notes › <skill or hook>`. A
+subagent's report is part of your turn: when you brief one, ask it to report what it could not
+do or had to work out, and log that as yours.
 
 A signal need not come from a fault. When no instruction covers what you learned, whether you
 worked it out or were told by the user or the system, log it as `memory`; when the gap is in an
@@ -33,7 +33,8 @@ When something works but could be simpler, shared, or removed, even away from yo
 it as `opportunity`. Both are hints; `observation-review` weighs them with the others and
 decides whether any is worth acting on.
 
-When in doubt, always log it: `observation-review` checks every entry.
+When in doubt, always log it, even what looks like your own slip: `observation-review` checks
+every entry against the text.
 
 ## The kind
 

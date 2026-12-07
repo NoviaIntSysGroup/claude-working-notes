@@ -28,7 +28,22 @@ claude plugin disable working-notes@working-notes
 
 The last line keeps it off by default, so it runs only in the repos you turn it on in.
 
-To update, pull in the clone, then run `claude plugin marketplace update working-notes`.
+## Update
+
+Claude Code runs a copy of the plugin made at install, stored under its version, not the clone
+itself. So a change reaches your repos only after you refresh that copy, from inside the clone:
+
+```sh
+git pull
+claude plugin marketplace update working-notes
+claude plugin update working-notes@working-notes
+```
+
+Then start a new session, or `/clear` a running one: the hook loads the skill at session start,
+so a session already open keeps the old text.
+
+To publish a change, bump `version` in `.claude-plugin/plugin.json` in the same commit, then
+push. With the version unchanged, the update can keep the old copy.
 
 ## Turn it on in a repo
 
